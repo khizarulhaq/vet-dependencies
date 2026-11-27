@@ -1,0 +1,14 @@
+interface:
+  display_name: Vet Dependencies
+  short_description: Check package advisories and upstream support before use
+  default_prompt: Use $vet-dependencies before introducing any third-party dependency
+    or import.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
