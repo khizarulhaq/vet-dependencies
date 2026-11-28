@@ -28,11 +28,11 @@ Ask your agent to use `vet-dependencies` before it changes a manifest or import,
 
 The agent reports the resolved version, decision, check date, advisory results and scope, and upstream support evidence. “No known applicable advisories found” describes what the checked sources reported; it is not a guarantee that the dependency is safe.
 
-See [SKILL.md](SKILL.md) for the full workflow.
+See [SKILL.md](skills/vet-dependencies/SKILL.md) for the full workflow.
 
 ## Publishing to skills.sh
 
-Publish this folder as the public GitHub repository `khizarulhaq/vet-dependencies`, with `SKILL.md` at the repository root. To confirm the CLI can discover the skill without installing it, run:
+The public GitHub repository is `khizarulhaq/vet-dependencies`. The installable skill lives in `skills/vet-dependencies/`; this README is outside the skill directory. To confirm the CLI can discover the published skill without installing it, run:
 
 ```sh
 npx skills add khizarulhaq/vet-dependencies --list
